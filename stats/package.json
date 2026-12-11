@@ -12,7 +12,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "test": "bun test src"
   },
   "dependencies": {
     "@opencode/plugin": "latest"
